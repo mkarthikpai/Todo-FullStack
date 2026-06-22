@@ -43,11 +43,33 @@ The application provides a clean and responsive interface for managing daily tas
 * Filter task views
 * Clear completed tasks
 
-> Add screenshots or GIF demos inside the `/Images` folder and reference them below.
+---
 
-```markdown
-![Todo Dashboard](./Images/dashboard.png)
-```
+# 📸 Application Screenshots
+
+<div align="center">
+
+<img src="./Images/Todo.png" width="800"/>
+
+### Main Dashboard
+
+<img src="./Images/Todo2.png" width="800"/>
+
+### Creating Todos
+
+<img src="./Images/Todo3.png" width="800"/>
+
+### Managing Tasks
+
+<img src="./Images/Todo4.png" width="800"/>
+
+### Filtering Tasks
+
+<img src="./Images/Todo5.png" width="800"/>
+
+### Completed Tasks View
+
+</div>
 
 ---
 
